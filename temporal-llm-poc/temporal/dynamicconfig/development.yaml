@@ -1,0 +1,3 @@
+# minimal dynamic config for Temporal dev
+frontend.enableClientVersionCheck:
+  - value: false
